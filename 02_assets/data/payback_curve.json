@@ -1,0 +1,52 @@
+[
+  {
+    "month": "M1",
+    "batches": 4,
+    "revenueRatio": 0.16
+  },
+  {
+    "month": "M2",
+    "batches": 8,
+    "revenueRatio": 0.31
+  },
+  {
+    "month": "M3",
+    "batches": 12,
+    "revenueRatio": 0.47
+  },
+  {
+    "month": "M4",
+    "batches": 16,
+    "revenueRatio": 0.63
+  },
+  {
+    "month": "M5",
+    "batches": 20,
+    "revenueRatio": 0.79
+  },
+  {
+    "month": "M6",
+    "batches": 24,
+    "revenueRatio": 0.94
+  },
+  {
+    "month": "M7",
+    "batches": 28,
+    "revenueRatio": 1.1
+  },
+  {
+    "month": "M8",
+    "batches": 32,
+    "revenueRatio": 1.26
+  },
+  {
+    "month": "M9",
+    "batches": 36,
+    "revenueRatio": 1.41
+  },
+  {
+    "month": "M10",
+    "batches": 40,
+    "revenueRatio": 1.57
+  }
+]

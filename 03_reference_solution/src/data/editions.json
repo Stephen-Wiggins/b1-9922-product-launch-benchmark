@@ -1,0 +1,29 @@
+[
+  {
+    "id": "core",
+    "nameZh": "VF-X1 Core 创客版",
+    "nameEn": "VF-X1 Core Edition",
+    "priceCny": 12800,
+    "featured": false,
+    "specsZh": "12k RPM 风冷主轴 · 10W 蓝光模块 · 开放工装台",
+    "specsEn": "12k RPM air spindle · 10W diode module · Open workbed"
+  },
+  {
+    "id": "pro",
+    "nameZh": "VF-X1 Pro 工作室旗舰版",
+    "nameEn": "VF-X1 Pro Flagship",
+    "priceCny": 19600,
+    "featured": true,
+    "specsZh": "18k RPM 液冷主轴 · 40W 紫外冷光 · 直线导轨 · 全域视觉",
+    "specsEn": "18k liquid spindle · 40W UV pulse · Linear rails · Vision camera"
+  },
+  {
+    "id": "lab",
+    "nameZh": "VF-X1 Lab 工业产研版",
+    "nameEn": "VF-X1 Lab Industrial",
+    "priceCny": 28400,
+    "featured": false,
+    "specsZh": "全套 Studio 套件 · H13 净化仓 · 频谱断刀预警 · 优先备件",
+    "specsEn": "Full Studio suite · H13 scrubber · Acoustic guard · Priority spares"
+  }
+]

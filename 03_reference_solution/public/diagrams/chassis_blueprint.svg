@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" fill="none">
+  <rect width="680" height="300" rx="16" fill="#18181B"/>
+  <rect x="40" y="36" width="600" height="228" rx="12" fill="#27272A" stroke="#52525B" stroke-width="2"/>
+  <rect x="76" y="70" width="160" height="160" rx="10" fill="#1C1917" stroke="#F97316" stroke-width="2.5"/>
+  <text x="156" y="142" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">CoreXY Gantry</text>
+  <text x="156" y="166" fill="#FDBA74" font-family="sans-serif" font-size="12" text-anchor="middle">0.01mm Repeat</text>
+  <line x1="236" y1="150" x2="292" y2="150" stroke="#F97316" stroke-width="3" stroke-dasharray="6 4"/>
+  <rect x="292" y="70" width="160" height="160" rx="10" fill="#1C1917" stroke="#14B8A6" stroke-width="2.5"/>
+  <text x="372" y="142" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">40W Solid-State</text>
+  <text x="372" y="166" fill="#5EEAD4" font-family="sans-serif" font-size="12" text-anchor="middle">355nm + 18k RPM</text>
+  <line x1="452" y1="150" x2="508" y2="150" stroke="#14B8A6" stroke-width="3" stroke-dasharray="6 4"/>
+  <rect x="508" y="70" width="96" height="160" rx="10" fill="#1C1917" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="556" y="142" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">Closed Loop</text>
+  <text x="556" y="166" fill="#D4D4D8" font-family="sans-serif" font-size="11" text-anchor="middle">HEPA Thermal</text>
+</svg>

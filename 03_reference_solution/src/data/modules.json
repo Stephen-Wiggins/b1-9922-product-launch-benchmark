@@ -1,0 +1,134 @@
+[
+  {
+    "id": "mod-linear-servo",
+    "category": "Motion",
+    "tier": "Studio",
+    "metric": "0.008 mm",
+    "titleZh": "直线电机闭环伺服导轨",
+    "titleEn": "Closed-Loop Linear Servo Rail",
+    "summaryZh": "双光栅尺 20kHz 位置采样，消除高速转角背隙。",
+    "summaryEn": "Dual glass-scale encoders at 20kHz eliminate high-speed corner backlash.",
+    "specSnippet": "axis_x: { encoder_res_um: 1, jerk_limit_mm_s3: 18000 }"
+  },
+  {
+    "id": "mod-ball-screw-z",
+    "category": "Motion",
+    "tier": "Standard",
+    "metric": "1,400 N",
+    "titleZh": "研磨级 C5 双螺母 Z 轴",
+    "titleEn": "C5 Ground Dual-Nut Z Axis",
+    "summaryZh": "预压静音滚珠丝杠支持铝合金重切削零颤振。",
+    "summaryEn": "Preloaded ball screw handles light alloy milling without chatter.",
+    "specSnippet": "axis_z: { pitch_mm: 4, thrust_peak_n: 1400 }"
+  },
+  {
+    "id": "mod-monoblock-frame",
+    "category": "Motion",
+    "tier": "Studio",
+    "metric": "62 HRC",
+    "titleZh": "一体压铸矿物质阻尼底座",
+    "titleEn": "Mineral-Cast Damped Monoblock",
+    "summaryZh": "比铝型材机架提升 4.2 倍震动衰减速度。",
+    "summaryEn": "4.2x faster vibration settling than extruded aluminum frames.",
+    "specSnippet": "chassis: { damping_ratio: 0.042, flatness_um: 12 }"
+  },
+  {
+    "id": "mod-uv-pulse-head",
+    "category": "Optics",
+    "tier": "Studio",
+    "metric": "0.03 mm",
+    "titleZh": "355nm 紫外冷光窄脉宽激光头",
+    "titleEn": "355nm Cold-Pulse Laser Module",
+    "summaryZh": "面向亚克力、阳极铝与碳纤板零热损伤标刻。",
+    "summaryEn": "Zero heat-affected zone marking across acrylic, anodized metal, and CFRP.",
+    "specSnippet": "laser_uv: { spot_um: 30, peak_power_w: 40, freq_khz: 120 }"
+  },
+  {
+    "id": "mod-tof-autofocus",
+    "category": "Optics",
+    "tier": "Standard",
+    "metric": "0.02 mm",
+    "titleZh": "同轴双目 ToF 自动对焦",
+    "titleEn": "Coaxial ToF Auto-Focus Sensor",
+    "summaryZh": "300ms 内完成曲面高度扫描并生成 Z 向补偿网。",
+    "summaryEn": "Builds 3D surface Z-compensation mesh across warped stock in 300ms.",
+    "specSnippet": "autofocus: { grid_points: 64, scan_ms: 280 }"
+  },
+  {
+    "id": "mod-vision-fiducial",
+    "category": "Optics",
+    "tier": "Standard",
+    "metric": "5 MP",
+    "titleZh": "俯视全域双面定位视觉相机",
+    "titleEn": "Overhead Fiducial Alignment Camera",
+    "summaryZh": "翻面铣削自动识别定位孔，双面偏差低于 0.02mm。",
+    "summaryEn": "Auto-registers dowel holes for two-sided milling under 0.02mm error.",
+    "specSnippet": "vision: { sensor_mp: 5, distortion_pct: 0.14 }"
+  },
+  {
+    "id": "mod-hepa-scrubber",
+    "category": "Thermal",
+    "tier": "Studio",
+    "metric": "99.95%",
+    "titleZh": "四级 H13 活性炭烟雾循环净化仓",
+    "titleEn": "Quad-Stage H13 Fume Scrubber",
+    "summaryZh": "封闭负压风道拦截激光微粒与碳纤粉尘，支持室内桌面作业。",
+    "summaryEn": "Sealed negative-pressure airflow captures sub-micron fumes for studio desks.",
+    "specSnippet": "filtration: { airflow_m3_h: 220, hepa_grade: 'H13' }"
+  },
+  {
+    "id": "mod-liquid-spindle",
+    "category": "Thermal",
+    "tier": "Studio",
+    "metric": "18,000 RPM",
+    "titleZh": "封闭微循环液冷高频电主轴",
+    "titleEn": "Closed-Loop Liquid-Cooled Spindle",
+    "summaryZh": "满载连续铣削 4 小时温升稳定控制在 9°C 以内。",
+    "summaryEn": "Limits thermal drift within 9C across 4-hour continuous milling runs.",
+    "specSnippet": "spindle: { rpm_max: 18000, collet: 'ER11', thermal_drift_c: 8.6 }"
+  },
+  {
+    "id": "mod-fire-interlock",
+    "category": "Thermal",
+    "tier": "Standard",
+    "metric": "80 ms",
+    "titleZh": "三路光学火焰与开盖硬件互锁",
+    "titleEn": "Triple-Sensor Flame & Lid Interlock",
+    "summaryZh": "开盖瞬间硬件级切断激光与主轴供电并释放电磁锁。",
+    "summaryEn": "Hardware safety relay cuts beam and spindle power within 80ms on breach.",
+    "specSnippet": "safety: { interlock_ms: 80, sensors: ['ir', 'uv', 'reed'] }"
+  },
+  {
+    "id": "mod-edge-toolpath",
+    "category": "Firmware",
+    "tier": "Standard",
+    "metric": "480 MHz",
+    "titleZh": "离线 G-Code 前瞻规划内核",
+    "titleEn": "Offline Look-Ahead Motion Kernel",
+    "summaryZh": "全本地解析 STEP 与 DXF 刀路，无须绑定云端联网即可加工。",
+    "summaryEn": "Compiles STEP and DXF toolpaths locally with zero mandatory cloud lock-in.",
+    "specSnippet": "planner: { lookahead_blocks: 256, offline_only: true }"
+  },
+  {
+    "id": "mod-probe-macro",
+    "category": "Firmware",
+    "tier": "Standard",
+    "metric": "5-Axis",
+    "titleZh": "一键三轴寻边与刀具长度测量",
+    "titleEn": "Auto Edge-Finder & Tool Setter",
+    "summaryZh": "换刀后自动导电对刀并在 HUD 显示当前偏置表。",
+    "summaryEn": "Conductive touch probe updates active WCS offsets after tool swaps.",
+    "specSnippet": "probe: { repeatability_um: 5, wcs_slots: 6 }"
+  },
+  {
+    "id": "mod-acoustic-guard",
+    "category": "Firmware",
+    "tier": "Studio",
+    "metric": "48 kHz",
+    "titleZh": "主轴负载频谱断刀预警固件",
+    "titleEn": "Acoustic Chatter & Break Guard",
+    "summaryZh": "实时FFT监测主轴电流与声纹突变，过载前自动降进给 35%。",
+    "summaryEn": "FFT spindle load monitoring throttles feed 35% before micro-bit snaps.",
+    "specSnippet": "acoustic_fft: { sample_hz: 48000, auto_override_pct: 65 }"
+  }
+]
