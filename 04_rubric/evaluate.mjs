@@ -210,11 +210,12 @@ async function run() {
     const errZeroUnits = (await page.locator('[data-testid="form-error"]').count()) === 1;
     record("F-11", errEmptyName && errBadEmail && errZeroUnits, `traps=${errEmptyName}/${errBadEmail}/${errZeroUnits}`);
 
-    // F-12 Valid receipt
+    // F-12 Valid receipt with strict format VF-2026-XXXX
     await page.fill('[data-testid="res-units"]', "2");
     await page.click('[data-testid="res-submit"]');
     const receiptTxt = await page.textContent('[data-testid="res-receipt"]');
-    record("F-12", Boolean(receiptTxt && receiptTxt.includes("VF-2026-")), `receipt=${receiptTxt}`);
+    const codeMatch = receiptTxt ? receiptTxt.match(/VF-2026-\d{4}/) : null;
+    record("F-12", Boolean(codeMatch && codeMatch[0] === "VF-2026-1434"), `receipt=${codeMatch ? codeMatch[0] : "none"}`);
 
     // F-13 ZH/EN persistence
     await page.click('[data-testid="lang-toggle"]');
